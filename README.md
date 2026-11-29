@@ -113,7 +113,7 @@ Desktop builds are currently designed to be built on the same host OS
 > [!CAUTION]
 > The Switch version is in Development but it may possibly not working. <br>
 > This custom lime is made by me. (WM/LXP) and some help may needed. <br>
-> Proceed with Caution
+> Proceed with Caution when you're using a Switch Tag.
 
 Join the Community
 ==================
