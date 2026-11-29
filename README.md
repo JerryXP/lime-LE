@@ -108,8 +108,12 @@ Lime currently supports the following targets:
     lime test hl
 
 Desktop builds are currently designed to be built on the same host OS
-(please note that switch may or may not work. Working on it soon.)
+<br>
 
+> [!CAUTION]
+> The Switch version is in Development but it may possibly not working. <br>
+> This custom lime is made by me. (WM/LXP) and some help may needed. <br>
+> Proceed with Caution
 
 Join the Community
 ==================
