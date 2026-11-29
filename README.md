@@ -100,6 +100,7 @@ Lime currently supports the following targets:
     lime test linux
     lime test android
     lime test ios
+    lime test switch
     lime test html5
     lime test flash
     lime test air
@@ -107,6 +108,7 @@ Lime currently supports the following targets:
     lime test hl
 
 Desktop builds are currently designed to be built on the same host OS
+(please note that switch may or may not work. Working on it soon.)
 
 
 Join the Community
